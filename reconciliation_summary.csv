@@ -1,0 +1,13 @@
+Gateway,Issue_Type,Action_Priority,Exception_Count,Total_Net_Diff,Total_Abs_Variance
+PayU,"Missing in Gateway","High - Investigate Missing Settlement",16,270705.53,270705.53
+CCAvenue,"Missing in Gateway","High - Investigate Missing Settlement",8,126841.12,126841.12
+Razorpay,"Missing in Gateway","High - Investigate Missing Settlement",10,114648.43,114648.43
+PayU,"Amount Mismatch","High - Verify Fee / Amount Variance",13,-133,307
+Razorpay,"Amount Mismatch","High - Verify Fee / Amount Variance",13,-192,268
+CCAvenue,"Amount Mismatch","High - Verify Fee / Amount Variance",10,-105,235
+CCAvenue,"Amount & Status Mismatch","High - Verify Fee / Amount Variance",5,11,51
+Razorpay,"Amount & Status Mismatch","High - Verify Fee / Amount Variance",3,-30,30
+PayU,"Amount & Status Mismatch","High - Verify Fee / Amount Variance",3,-4,16
+Razorpay,"Status Mismatch","Medium - Check Webhook / Status Sync",65,0,0
+CCAvenue,"Status Mismatch","Medium - Check Webhook / Status Sync",62,0,0
+PayU,"Status Mismatch","Medium - Check Webhook / Status Sync",48,0,0
