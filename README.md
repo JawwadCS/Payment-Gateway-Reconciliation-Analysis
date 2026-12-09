@@ -1,35 +1,45 @@
 # University Fee Collection Analysis Dashboard
-### Financial Data Analysis & Reporting
-Project Overview
-This project focuses on analyzing university fee collection records and identifying payment-related differences between transaction data and internal records.
+### Financial Data Analysis & Reporting Using Excel, SQL and Power BI
 
-The objective is to organize financial data, review collection records, and present useful information through Excel-based reporting.
+## Project Overview
 
-Project Objectives
-Analyze university fee collection data.
-Review payment transactions against internal records.
-Identify unmatched and exceptional records.
-Summarize collection and reconciliation information.
-Support better financial reporting and monitoring.
-Tools & Technologies
+This project focuses on analyzing university fee collection and payment transaction data. It includes reviewing internal records, identifying payment discrepancies, and presenting financial insights through an interactive Power BI dashboard.
+
+## Project Objectives
+
+Analyze university fee collection records.
+Compare gateway transactions with internal records.
+Identify unmatched and exceptional transactions.
+Analyze payment discrepancies and settlement variances.
+Present key findings through dashboards and reports.
+
+## Tools & Technologies
+
 Microsoft Excel
-SQL
-CSV Dataset
-Project Files
+SQL (MySQL)
+Microsoft Power BI
+CSV datasets
+Dashboard Preview
+University Fee Collection Dashboard
+
+## Project Files
+
 University_Fee_Collection_Analysis.xlsx – Excel analysis workbook.
-dashboard-preview.png – Dashboard preview.
-Gateway_Transactions.csv – Gateway transaction dataset.
+dashboard-preview.PNG – Power BI dashboard preview.
+Gateway_Transactions.csv – Gateway transaction data.
 Internal_Records.csv – Internal transaction records.
 Internal_Record.sql – SQL queries.
 reconciliation_exceptions.csv – Exception records.
 reconciliation_summary.csv – Reconciliation summary.
-Dashboard Preview
-Dashboard Preview
 
-Key Learning Outcomes
-Working with structured financial datasets.
-Understanding transaction reconciliation.
-Organizing and analyzing data.
-Using Excel and SQL for reporting and analysis.
-Disclaimer
-This project is created for learning and portfolio purposes. The datasets are sample data and do not contain confidential university or student information.
+## Key Analysis Areas
+
+Payment gateway transaction analysis.
+Internal vs gateway record comparison.
+Exception identification.
+Settlement variance analysis.
+Financial reporting and dashboard visualization.
+
+## Disclaimer
+
+This is a portfolio project for learning and demonstration purposes. The datasets should contain only sample or anonymized information, not confidential university or student records.
