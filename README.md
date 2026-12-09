@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project focuses on analyzing university fee collection and payment transaction data. It includes reviewing internal records, identifying payment discrepancies, and presenting financial insights through an interactive Power BI dashboard.
+This project focuses on analyzing university fee collection and payment transaction data across gateways (PayU, CCAvenue, and Razorpay). It covers reconciling internal records against gateway logs, identifying 256 exceptions and settlement variances, and presenting actionable insights through an interactive Power BI dashboard.
 
 ## Project Objectives
 
@@ -29,6 +29,7 @@ This project focuses on analyzing university fee collection and payment transact
 
 ## Project Files
 
+- `University_Fee_Reconciliation_Analysis.pbix` – Interactive Power BI dashboard file.
 - `University_Fee_Collection_Analysis.xlsx` – Excel analysis workbook.
 - `dashboard-preview.PNG` – Power BI dashboard preview.
 - `Gateway_Transactions.csv` – Gateway transaction data.
@@ -39,10 +40,10 @@ This project focuses on analyzing university fee collection and payment transact
 
 ## Key Analysis Areas
 
-- Payment gateway transaction analysis.
-- Internal vs gateway record comparison.
-- Exception identification.
-- Settlement variance analysis.
+- Multi-gateway payment transaction analysis (PayU, CCAvenue, Razorpay).
+- Internal vs. gateway record reconciliation.
+- Exception tracking (256 exceptions identified).
+- Settlement variance analysis (including ₹5,11,742.08 net variance).
 - Financial reporting and dashboard visualization.
 
 ## Disclaimer
