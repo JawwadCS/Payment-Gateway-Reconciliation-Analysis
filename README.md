@@ -1,24 +1,35 @@
-# University Fee Collection Analysis
+# University Fee Collection Analysis Dashboard
 ### Financial Data Analysis & Reporting
+Project Overview
+This project focuses on analyzing university fee collection records and identifying payment-related differences between transaction data and internal records.
 
-An end-to-end Data Analytics portfolio project covering **Excel**, **SQL (MySQL)**, and **Microsoft Power BI** to reconcile internal transaction records against payment gateway transactions (`PayU`, `CCAvenue`, `Razorpay`) and track settlement variances.
+The objective is to organize financial data, review collection records, and present useful information through Excel-based reporting.
 
-## Dashboard Preview
+Project Objectives
+Analyze university fee collection data.
+Review payment transactions against internal records.
+Identify unmatched and exceptional records.
+Summarize collection and reconciliation information.
+Support better financial reporting and monitoring.
+Tools & Technologies
+Microsoft Excel
+SQL
+CSV Dataset
+Project Files
+University_Fee_Collection_Analysis.xlsx – Excel analysis workbook.
+dashboard-preview.png – Dashboard preview.
+Gateway_Transactions.csv – Gateway transaction dataset.
+Internal_Records.csv – Internal transaction records.
+Internal_Record.sql – SQL queries.
+reconciliation_exceptions.csv – Exception records.
+reconciliation_summary.csv – Reconciliation summary.
+Dashboard Preview
+Dashboard Preview
 
-![Power BI Dashboard Preview](My%20Reco%20Power%20BI%20DB.PNG)
-
-## Key Highlights & Metrics
-- **Total Exceptions Identified:** `256` discrepancies across payment gateways and issue categories.
-- **Exception Categories Tracked:** `Amount Mismatch`, `Status Mismatch`, `Missing in Gateway`, and `Amount & Status Mismatch`.
-- **Variance & Settlement Metrics:** Tracks `Internal_Amount`, `Gateway_Amount`, `Net_Amount_Diff`, and `Total_Abs_Variance` to pinpoint discrepancies quickly.
-
-## Repository Files
-- `Internal_Records.csv` & `Gateway_Transactions.csv`: Source internal and payment gateway transaction datasets.
-- `Master Excel Data.xlsx`: Excel reconciliation workbook with pivot summary and variance charts.
-- `reconciliation_exceptions.csv` & `reconciliation_summary.csv`: SQL reconciliation exception records and aggregated summary outputs.
-- Power BI Dashboard (`.pbix`) & Screenshot: Interactive dark-theme executive dashboard with cross-filtering and exception table.
-
-## Tools & Skills Used
-- **SQL (MySQL):** Joins, exception classification logic, aggregations, and view creation
-- **Microsoft Excel:** Data structuring, pivot tables, variance checks, and charts
-- **Microsoft Power BI:** KPI cards, bar/column charts, cross-filtering, visual-level filters, and report formatting
+Key Learning Outcomes
+Working with structured financial datasets.
+Understanding transaction reconciliation.
+Organizing and analyzing data.
+Using Excel and SQL for reporting and analysis.
+Disclaimer
+This project is created for learning and portfolio purposes. The datasets are sample data and do not contain confidential university or student information.
