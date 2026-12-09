@@ -1,4 +1,5 @@
-# Payment Gateway Reconciliation & Settlement Variance Analysis
+# University Fee Collection Analysis
+### Financial Data Analysis & Reporting
 
 An end-to-end Data Analytics portfolio project covering **Excel**, **SQL (MySQL)**, and **Microsoft Power BI** to reconcile internal transaction records against payment gateway transactions (`PayU`, `CCAvenue`, `Razorpay`) and track settlement variances.
 
