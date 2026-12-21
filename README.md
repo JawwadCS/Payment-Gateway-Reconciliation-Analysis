@@ -1,14 +1,14 @@
-# University Fee Collection Analysis Dashboard
+# Payment Gateway Reconciliation Analysis
 
 ### Financial Data Analysis & Reporting Using Excel, SQL and Power BI
 
 ## Project Overview
 
-This project focuses on analyzing university fee collection and payment transaction data across gateways (PayU, CCAvenue, and Razorpay). It covers reconciling internal records against gateway logs, identifying 256 exceptions and settlement variances, and presenting actionable insights through an interactive Power BI dashboard.
+This project focuses on analyzing payment gateway reconciliation and settlement variance across PayU, CCAvenue, and Razorpay. It covers reconciling internal records against gateway logs, identifying 256 exceptions and settlement variances, and presenting actionable insights through an interactive Power BI dashboard.
 
 ## Project Objectives
 
-- Analyze university fee collection records.
+- Analyze payment transaction and fee collection records.
 - Compare gateway transactions with internal records.
 - Identify unmatched and exceptional transactions.
 - Analyze payment discrepancies and settlement variances.
@@ -23,18 +23,19 @@ This project focuses on analyzing university fee collection and payment transact
 
 ## Dashboard Preview
 
-[![University Fee Collection Analysis Dashboard](dashboard-preview.PNG)](dashboard-preview.PNG)
+[![Payment Gateway Reconciliation Analysis](Payment_Gateway_Reconciliation_Dashboard.PNG)](Payment_Gateway_Reconciliation_Dashboard.PNG)
 
 *Click the dashboard image to view it in full size.*
 
 ## Project Files
 
-- `University_Fee_Reconciliation_Analysis.pbix` – Interactive Power BI dashboard file.
+- `Payment_Gateway_Reconciliation_Analysis.pbix` – Interactive Power BI dashboard file.
 - `University_Fee_Collection_Analysis.xlsx` – Excel analysis workbook.
-- `dashboard-preview.PNG` – Power BI dashboard preview.
+- `Payment_Gateway_Reconciliation_Dashboard.PNG` – Latest Power BI dashboard preview.
+- `My Reco Power BI DB.PNG` – Reference dashboard preview image (if retained in the repository).
 - `Gateway_Transactions.csv` – Gateway transaction data.
 - `Internal_Records.csv` – Internal transaction records.
-- `Internal_Record.sql` – SQL queries.
+- `Internal_Record.sql` – SQL queries and insert scripts.
 - `reconciliation_exceptions.csv` – Exception records.
 - `reconciliation_summary.csv` – Reconciliation summary.
 
