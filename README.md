@@ -31,8 +31,7 @@ This project focuses on analyzing payment gateway reconciliation and settlement 
 
 - `Payment_Gateway_Reconciliation_Analysis.pbix` – Interactive Power BI dashboard file.
 - `University_Fee_Collection_Analysis.xlsx` – Excel analysis workbook.
-- `Payment_Gateway_Reconciliation_Dashboard.PNG` – Latest Power BI dashboard preview.
-- `My Reco Power BI DB.PNG` – Reference dashboard preview image (if retained in the repository).
+- `Payment_Gateway_Reconciliation_Dashboard.PNG` – Power BI dashboard preview.
 - `Gateway_Transactions.csv` – Gateway transaction data.
 - `Internal_Records.csv` – Internal transaction records.
 - `Internal_Record.sql` – SQL queries and insert scripts.
